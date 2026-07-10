@@ -1,0 +1,36 @@
+schema_version = "1.1"
+
+artifacts = ["/app/report.json"]
+
+[task]
+name = "dynamo/log-report"
+description = "Parse an Apache-style access log and produce an exact JSON traffic summary."
+keywords = ["logs", "json", "data-processing"]
+
+[[task.authors]]
+name = "Preyash Kharva"
+email = "kharvapreyash7@gmail.com"
+
+[metadata]
+author_name = "Preyash Kharva"
+author_email = "kharvapreyash7@gmail.com"
+difficulty = "easy"
+category = "data_processing_and_etl"
+tags = ["text-processing", "access-logs", "json"]
+expert_time_estimate_min = 15.0
+junior_time_estimate_min = 45.0
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 120.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+gpus = 0
+allow_internet = false
+mcp_servers = []
